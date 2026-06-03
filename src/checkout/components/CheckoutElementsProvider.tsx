@@ -207,3 +207,6 @@ CheckoutElementsProvider.propTypes = {
     elementsOptions: PropTypes.object,
   }).isRequired,
 } as PropTypes.ValidationMap<CheckoutElementsProviderProps>;
+
+
+export default CheckoutElementsProvider;

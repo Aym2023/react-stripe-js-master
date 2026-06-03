@@ -206,3 +206,17 @@ export const useCheckoutForm = (): StripeUseCheckoutFormResult => {
   }
   return mapStateToCheckoutResult<StripeCheckoutFormValue>(checkoutState);
 };
+
+iterface CheckoutProviderProps {
+  children: React.ReactNode;
+  value: CheckoutContextValue;
+}
+
+export const CheckoutProvider: React.FC<CheckoutProviderProps> = ({
+  children,
+  value,
+}) => {
+  return (
+    <CheckoutContext.Provider value={value}>{children}</CheckoutContext.Provider>
+  );
+}
